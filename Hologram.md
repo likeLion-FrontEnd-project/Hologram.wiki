@@ -1,3 +1,3 @@
-- [페이지 기능 상세 설명](https://github.com/likeLion-FrontEnd-project/Hologram/wiki/%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85)
+- [페이지 기능 상세 설명](https://github.com/likeLion-FrontEnd-project/Hologram/wiki/%ED%8E%98%EC%9D%B4%EC%A7%80-%EA%B8%B0%EB%8A%A5-%EC%83%81%EC%84%B8-%EC%84%A4%EB%AA%85)
 - [트러블 슈팅](https://github.com/likeLion-FrontEnd-project/Hologram/wiki/%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85)
 - [핵심 기능](https://github.com/likeLion-FrontEnd-project/Hologram/wiki/%ED%95%B5%EC%8B%AC-%EA%B8%B0%EB%8A%A5)
